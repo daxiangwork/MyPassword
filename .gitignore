@@ -1,0 +1,7 @@
+/core/target
+**/DerivedData
+**/xcuserdata
+*.mpv
+*.mpk
+*.bak
+.DS_Store
